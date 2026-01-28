@@ -1,0 +1,119 @@
+---
+// Header component - site navigation
+---
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="/" class="logo" aria-label="Project Prophet Home">
+        <span>Project Prophet</span>
+      </a>
+      <ul role="list" class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#personas">Who It's For</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">Login</a>
+        <a href="#cta" class="btn-primary">Start Free Trial</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  header {
+    padding-block: var(--space-4);
+    border-bottom: 1px solid var(--border-subtle);
+    background: rgba(10, 15, 20, 0.8);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-8);
+  }
+
+  .logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    transition: color var(--duration-normal) var(--ease-out);
+  }
+
+  .logo:hover {
+    color: var(--accent-primary);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: var(--space-8);
+    flex: 1;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.9375rem;
+  }
+
+  .nav-links a:hover {
+    color: var(--text-primary);
+  }
+
+  .nav-actions {
+    display: flex;
+    gap: var(--space-4);
+    align-items: center;
+  }
+
+  .btn-ghost {
+    padding: var(--space-2) var(--space-4);
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.9375rem;
+    border-radius: 6px;
+    transition: all var(--duration-normal) var(--ease-out);
+  }
+
+  .btn-ghost:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .btn-primary {
+    padding: var(--space-3) var(--space-6);
+    background: var(--accent-primary);
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    border-radius: 8px;
+    transition: all var(--duration-normal) var(--ease-out);
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-accent);
+  }
+
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+
+    nav {
+      gap: var(--space-4);
+    }
+
+    .btn-ghost {
+      display: none;
+    }
+  }
+</style>

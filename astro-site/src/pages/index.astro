@@ -1,0 +1,421 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Section from '../components/Section.astro';
+import FeatureGrid from '../components/FeatureGrid.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+import PersonaCard from '../components/PersonaCard.astro';
+import ProblemCard from '../components/ProblemCard.astro';
+import StatCard from '../components/StatCard.astro';
+import CTA from '../components/CTA.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout 
+  title="Project Prophet - Resource Planning Meets Financial Intelligence"
+  description="See the money behind every staffing decision. Plan projects, allocate resources, and understand profit impact—all in one simple view."
+>
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <Hero 
+      heading="See the Money Behind Every Staffing Decision"
+      subheading="Stop juggling spreadsheets and disconnected tools. Project Prophet combines resource planning with real-time financial forecasting for digital agencies."
+    >
+      <div slot="actions">
+        <a href="#cta" class="btn-primary">Start Free 14-Day Trial</a>
+        <a href="#features" class="btn-secondary">Explore Features</a>
+      </div>
+    </Hero>
+
+    <!-- Problem Section -->
+    <Section 
+      id="problems"
+      variant="dark"
+      heading="Your Current Reality"
+      subheading="Sound familiar? You're not alone."
+    >
+      <FeatureGrid columns={3}>
+        <ProblemCard 
+          icon="📊"
+          title="Disconnected Tools"
+          description="Resource planning lives in Harvest Forecast. Financials live in Excel. You waste hours every week reconciling the two, and the data is always out of sync."
+        />
+        <ProblemCard 
+          icon="⏰"
+          title="Delayed Insights"
+          description="By the time you figure out a project lost money, it's already over. You need to see margin impact in real-time, not three months later."
+        />
+        <ProblemCard 
+          icon="❓"
+          title="Impossible Questions"
+          description="Simple questions like 'When is Sarah available?' or 'Can we take on this $200k project?' take hours to answer with confidence."
+        />
+      </FeatureGrid>
+    </Section>
+
+    <!-- Solution Highlight -->
+    <Section variant="accent">
+      <div class="solution-highlight">
+        <h2>One Tool. Complete Picture.</h2>
+        <p>Plan projects, allocate resources, and understand profit impact—all in one simple view. No more spreadsheet gymnastics. No more delayed discoveries. Just clarity.</p>
+      </div>
+    </Section>
+
+    <!-- Features Section -->
+    <Section 
+      id="features"
+      heading="Everything You Need, Nothing You Don't"
+      subheading="Built specifically for digital agencies that need to see the intersection of people, projects, and profit."
+    >
+      <FeatureGrid columns={3}>
+        <FeatureCard 
+          icon="👥"
+          title="Resource Planning with Financial Context"
+          description="Visual timeline showing who's working on what—with real-time cost and margin calculations built in."
+        >
+          <ul>
+            <li>See overbooked and underutilized team members at a glance</li>
+            <li>Drag-and-drop assignments with instant cost impact</li>
+            <li>Answer "when is X available?" in 30 seconds</li>
+            <li>Track utilization rates across your team</li>
+          </ul>
+        </FeatureCard>
+
+        <FeatureCard 
+          icon="💰"
+          title="Real-Time Project Profitability"
+          description="Know if a project is making money right now, not months later. See margin impact before you make staffing decisions."
+        >
+          <ul>
+            <li>Live profit margins on every project</li>
+            <li>Cost breakdowns by team member and time period</li>
+            <li>Budget burn tracking and alerts</li>
+            <li>Project health indicators at a glance</li>
+          </ul>
+        </FeatureCard>
+
+        <FeatureCard 
+          icon="🎯"
+          title="What-If Scenario Planning"
+          description="Model new opportunities without affecting your active data. Compare different staffing approaches. Make informed decisions."
+        >
+          <ul>
+            <li>Test "what if we win this RFP?" scenarios</li>
+            <li>Compare different staffing strategies side-by-side</li>
+            <li>Forecast revenue with weighted pipeline</li>
+            <li>Convert scenarios to live projects instantly</li>
+          </ul>
+        </FeatureCard>
+
+        <FeatureCard 
+          icon="📈"
+          title="Agency-Wide Financial Dashboard"
+          description="Get a snapshot of business health in 10 seconds. See total margins, utilization rates, and revenue forecasts."
+        >
+          <ul>
+            <li>Real-time revenue and cost tracking</li>
+            <li>Team utilization and bench time visibility</li>
+            <li>Client profitability analysis</li>
+            <li>Quarterly and annual revenue forecasting</li>
+          </ul>
+        </FeatureCard>
+
+        <FeatureCard 
+          icon="⚡"
+          title="Lightning-Fast Setup"
+          description="Get value in minutes, not weeks. No complex forms. No mandatory fields. Start with what you know, add details as you go."
+        >
+          <ul>
+            <li>Add a team member in under 30 seconds</li>
+            <li>Create projects with just name and dates</li>
+            <li>Use placeholders for uncertain pipeline</li>
+            <li>Guided onboarding to first value in 10 minutes</li>
+          </ul>
+        </FeatureCard>
+
+        <FeatureCard 
+          icon="🔍"
+          title="Weekly & Monthly Focus"
+          description="Optimized for the planning horizon that actually matters. Not days and tasks—weeks and months."
+        >
+          <ul>
+            <li>Weekly and monthly timeline views</li>
+            <li>Gantt-style project visualization</li>
+            <li>See where projects overlap and end</li>
+            <li>Plan 3-6 months ahead with confidence</li>
+          </ul>
+        </FeatureCard>
+      </FeatureGrid>
+    </Section>
+
+    <!-- Personas Section -->
+    <Section 
+      id="personas"
+      variant="dark"
+      heading="Built for Agency Teams"
+      subheading="Whether you manage resources, track finances, or make strategic decisions, Project Prophet gives you the insights you need."
+    >
+      <FeatureGrid columns={3}>
+        <PersonaCard 
+          name="For Resource Managers"
+          role="Rachel, Resource Manager at 25-person agency"
+          quote="I spend half my week in spreadsheets trying to figure out who's doing what and whether we can take on new work. I need one place that shows me the full picture—people, projects, and money."
+          variant="primary"
+        >
+          <div class="benefits">
+            <h4>Project Prophet helps you:</h4>
+            <ul>
+              <li>Eliminate double-booking incidents completely</li>
+              <li>Answer availability questions in under 30 seconds</li>
+              <li>Identify who's rolling off projects before it becomes a problem</li>
+              <li>See financial impact of every staffing decision</li>
+              <li>Cut resource planning time in half</li>
+            </ul>
+          </div>
+        </PersonaCard>
+
+        <PersonaCard 
+          name="For Finance Teams"
+          role="Fiona, Finance Manager / Fractional CFO"
+          quote="By the time I figure out a project lost money, it's already over. I need to see margin impact in real-time, not three months later when I'm reconciling invoices."
+          variant="secondary"
+        >
+          <div class="benefits">
+            <h4>Project Prophet helps you:</h4>
+            <ul>
+              <li>Track project profitability in real-time</li>
+              <li>Forecast revenue within 10% accuracy</li>
+              <li>Identify at-risk projects before they go negative</li>
+              <li>Eliminate manual margin calculations</li>
+              <li>Cut monthly close time by days</li>
+            </ul>
+          </div>
+        </PersonaCard>
+
+        <PersonaCard 
+          name="For Agency Owners"
+          role="Alex, Founder & CEO"
+          quote="I need to know three things: Are we making money? Do we have capacity? What does the future look like? I shouldn't need three different tools and a meeting to find out."
+          variant="tertiary"
+        >
+          <div class="benefits">
+            <h4>Project Prophet helps you:</h4>
+            <ul>
+              <li>Get business health snapshot in 10 seconds</li>
+              <li>Make pipeline decisions with full data, not gut feel</li>
+              <li>Know exactly when to hire vs. when to wait</li>
+              <li>Compare potential projects and their impact</li>
+              <li>Maintain healthy 70-85% utilization rates</li>
+            </ul>
+          </div>
+        </PersonaCard>
+      </FeatureGrid>
+    </Section>
+
+    <!-- Stats Section -->
+    <Section variant="accent">
+      <div class="stats-section">
+        <div class="section-header">
+          <h2>The Impact</h2>
+          <p>Real results from agencies like yours</p>
+        </div>
+        <FeatureGrid columns={4}>
+          <StatCard value="50%" label="Less Time on Resource Planning" />
+          <StatCard value="30sec" label="To Answer Availability Questions" />
+          <StatCard value="80%" label="Retire Their Side Spreadsheets" />
+          <StatCard value="10min" label="From Signup to First Value" />
+        </FeatureGrid>
+      </div>
+    </Section>
+
+    <!-- Pricing Teaser -->
+    <Section 
+      id="pricing"
+      heading="Simple, Transparent Pricing"
+      subheading="Start small, scale as you grow. No surprises."
+    >
+      <div class="pricing-teaser">
+        <div class="pricing-card">
+          <p class="pricing-label">Plans starting at</p>
+          <p class="pricing-value">$49<span>/month</span></p>
+          <p class="pricing-details">14-day free trial • No credit card required<br>All features included • Cancel anytime</p>
+          <a href="#cta" class="btn-primary">See All Plans</a>
+        </div>
+      </div>
+    </Section>
+
+    <!-- Final CTA -->
+    <CTA 
+      heading="Stop Juggling. Start Forecasting."
+      description="Join agencies who've replaced spreadsheets and disconnected tools with one simple view of people, projects, and profit."
+    >
+      <a href="#" class="btn-primary btn-large">Start Your Free 14-Day Trial</a>
+      <a href="#" class="btn-secondary">Schedule a Demo</a>
+    </CTA>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  /* Buttons */
+  .btn-primary,
+  .btn-secondary {
+    display: inline-block;
+    padding: var(--space-4) var(--space-8);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: all var(--duration-normal) var(--ease-out);
+    text-align: center;
+  }
+
+  .btn-primary {
+    background: var(--accent-primary);
+    color: var(--text-primary);
+    border: none;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-accent);
+  }
+
+  .btn-large {
+    padding: var(--space-5) var(--space-12);
+    font-size: 1.125rem;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-medium);
+  }
+
+  .btn-secondary:hover {
+    background: var(--bg-hover);
+    border-color: var(--border-strong);
+    color: var(--text-primary);
+  }
+
+  /* Solution Highlight */
+  .solution-highlight {
+    text-align: center;
+    max-width: 800px;
+    margin-inline: auto;
+    padding: var(--space-12);
+  }
+
+  .solution-highlight h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-block-end: var(--space-6);
+  }
+
+  .solution-highlight p {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 1.7;
+  }
+
+  /* Feature Lists */
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-block-start: var(--space-4);
+  }
+
+  li {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    padding-left: var(--space-6);
+    position: relative;
+  }
+
+  li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--text-success);
+    font-weight: 700;
+  }
+
+  /* Benefits Section */
+  .benefits h4 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-block-end: var(--space-4);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .benefits ul li::before {
+    content: "→";
+    color: var(--accent-primary);
+  }
+
+  /* Stats Section */
+  .stats-section {
+    text-align: center;
+  }
+
+  .stats-section .section-header {
+    margin-block-end: var(--space-12);
+  }
+
+  /* Pricing Teaser */
+  .pricing-teaser {
+    display: flex;
+    justify-content: center;
+  }
+
+  .pricing-card {
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-medium);
+    border-radius: 16px;
+    padding: var(--space-12);
+    text-align: center;
+    max-width: 500px;
+  }
+
+  .pricing-label {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-block-end: var(--space-3);
+  }
+
+  .pricing-value {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    line-height: 1;
+    margin-block-end: var(--space-4);
+  }
+
+  .pricing-value span {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+  }
+
+  .pricing-details {
+    font-size: 0.9375rem;
+    color: var(--text-tertiary);
+    line-height: 1.7;
+    margin-block-end: var(--space-8);
+  }
+
+  @media (max-width: 768px) {
+    .btn-primary,
+    .btn-secondary {
+      width: 100%;
+    }
+  }
+</style>

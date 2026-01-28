@@ -1,0 +1,71 @@
+---
+interface Props {
+  name: string;
+  role: string;
+  quote: string;
+  variant?: 'primary' | 'secondary' | 'tertiary';
+}
+
+const { name, role, quote, variant = 'primary' } = Astro.props;
+---
+
+<div class={`persona-card persona-${variant}`}>
+  <div class="persona-header">
+    <h3>{name}</h3>
+    <p class="persona-role">{role}</p>
+  </div>
+  <blockquote>
+    "{quote}"
+  </blockquote>
+  <div class="persona-benefits">
+    <slot />
+  </div>
+</div>
+
+<style>
+  .persona-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-medium);
+    border-left: 4px solid var(--accent-primary);
+    border-radius: 12px;
+    padding: var(--space-8);
+  }
+
+  .persona-secondary {
+    border-left-color: var(--text-success);
+  }
+
+  .persona-tertiary {
+    border-left-color: var(--text-warning);
+  }
+
+  .persona-header {
+    margin-block-end: var(--space-6);
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-block-end: var(--space-2);
+  }
+
+  .persona-role {
+    color: var(--text-tertiary);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  blockquote {
+    border-left: 3px solid var(--border-medium);
+    padding-left: var(--space-4);
+    margin-block: var(--space-6);
+    font-style: italic;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  .persona-benefits {
+    margin-block-start: var(--space-6);
+  }
+</style>

@@ -1,0 +1,34 @@
+---
+interface Props {
+  value: string;
+  label: string;
+}
+
+const { value, label } = Astro.props;
+---
+
+<div class="stat-card">
+  <div class="stat-value">{value}</div>
+  <div class="stat-label">{label}</div>
+</div>
+
+<style>
+  .stat-card {
+    text-align: center;
+    padding: var(--space-8);
+  }
+
+  .stat-value {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    color: var(--text-success);
+    line-height: 1;
+    margin-block-end: var(--space-3);
+  }
+
+  .stat-label {
+    font-size: clamp(0.875rem, 2vw, 1.125rem);
+    color: var(--text-secondary);
+    line-height: 1.4;
+  }
+</style>

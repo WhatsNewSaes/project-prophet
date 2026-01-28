@@ -1,0 +1,127 @@
+---
+// Footer component
+---
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="logo">Project Prophet</span>
+        <p>Resource planning meets financial intelligence for digital agencies.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-section">
+          <h3>Product</h3>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Company</h3>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul role="list">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {new Date().getFullYear()} Project Prophet. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-subtle);
+    padding-block: var(--space-16) var(--space-8);
+    margin-block-start: var(--space-24);
+  }
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--space-12);
+    margin-block-end: var(--space-12);
+  }
+
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .footer-brand p {
+    color: var(--text-tertiary);
+    font-size: 0.875rem;
+    max-width: 300px;
+    line-height: 1.6;
+  }
+
+  .footer-nav {
+    display: contents;
+  }
+
+  .footer-section h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-block-end: var(--space-4);
+  }
+
+  .footer-section ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .footer-section a {
+    color: var(--text-tertiary);
+    font-size: 0.875rem;
+    transition: color var(--duration-normal) var(--ease-out);
+  }
+
+  .footer-section a:hover {
+    color: var(--text-primary);
+  }
+
+  .footer-bottom {
+    padding-block-start: var(--space-8);
+    border-top: 1px solid var(--border-subtle);
+    text-align: center;
+  }
+
+  .footer-bottom p {
+    color: var(--text-tertiary);
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 768px) {
+    .footer-content {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+
+    .footer-brand p {
+      max-width: 100%;
+    }
+  }
+</style>
